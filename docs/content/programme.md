@@ -76,14 +76,14 @@ program:
 
   - day: Tuesday 19th of January
     time: "09:00 – 10:30"
-    title: Talks 3 (Chair Jamila Pegues)
+    title: Talks 3 (Chair Heather Johnston)
     description: |2-
       Joshua Lovell: Protoplanetary disk evolution and debris disk formation in Taurus: an SMA & ALMA + SED study of all the earliest type class II & III stars
       Sebastian Marino: TBD
       Cat Sarosi: TBD
-      Ewine van Dishoeck: Composition of ices feeding planet-forming disks
       Matthias Samland: Life After Herbig: Debris Disks Around the Descendants of Herbig Stars
-
+      Ewine van Dishoeck: Composition of ices feeding planet-forming disks
+    
   - day: Tuesday 19th of January
     time: "10:30 – 11:00"
     title: Break
@@ -195,7 +195,7 @@ program:
 
   - day: Thursday 21st of January
     time: "11:00 – 12:30"
-    title: Talks 9 (Chair Jenny Frediani)
+    title: Talks 9 (Chair Jamila Pegues)
     description: |2-
       Gwendolyn Meeus: The evolution of the X-ray emission in intermediate-mass PMS stars: connection to accretion properties?
       Lucia Fullana: Unveiling the Accretion Process in Massive Young Stellar Objects
@@ -263,4 +263,4 @@ program:
 
 The workshop will run from Monday the 18th to Friday the 22nd of January, and will also include a welcome reception on the evening of Sunday the 17th of January. Below we include a schematic of the program, and all talk titles. Science talks are expected to have a duration of 15 minutes, followed by questions. The program can be subject to change as the participant list is finalised.
 
-<img src="static/img/Ringberg_Schedule_v04.png" style="display:block; margin:0 auto; max-width:100%; height:auto;">
+<img src="static/img/Ringberg_Schedule_v05.png" style="display:block; margin:0 auto; max-width:100%; height:auto;">
