@@ -81,7 +81,7 @@ program:
       Joshua Lovell: Protoplanetary disk evolution and debris disk formation in Taurus: an SMA & ALMA + SED study of all the earliest type class II & III stars
       Sebastian Marino: TBD
       Cat Sarosi: TBD
-      Ewine van Dishoeck: TBD
+      Ewine van Dishoeck: Composition of ices feeding planet-forming disks
       Matthias Samland: Life After Herbig: Debris Disks Around the Descendants of Herbig Stars
 
   - day: Tuesday 19th of January
@@ -105,7 +105,7 @@ program:
     time: "14:00 – 15:30"
     title: Talks 5 (Chair Antoine Alaguero)
     description: |2-
-      Dana Anderson: Cold Chemistry Tracers in T Tauri and Herbig Planet-forming Disks.
+      Dana Anderson: Cold Chemistry Tracers in T Tauri and Herbig Planet-forming Disks
       Maria Ramirez-Tannus: TBD
       Jenny Calahan: Modeling the Inner Disk of Herbigs
       Jenny Frediani: The chemistry of Herbig inner disks: connecting JWST observations and thermochemical models
@@ -151,7 +151,7 @@ program:
     title: Talks 7 (Chair Haochang Jiang)
     description: |2-
       Antoine Alaguero: Disc dynamics and grain properties in the triple system V892 Tau
-      Ignacio Mendigutia: TBD
+      Ignacio Mendigutia: Herbig stars: Completing the accretion picture across stellar masses
       René Oudmaijer: TBD
       Benjamin Montesinos: The formation of massive stars: An approach to model the accretion boundary layer using Cloudy
       
@@ -236,8 +236,8 @@ program:
     time: "09:00 – 10:30"
     title: Talks 10 (Chair Arun Roy)
     description: |2-
-      Guillaume Bourdarot: TBD
-      Lucas Labadie: TBD
+      Guillaume Bourdarot: Direct observations of the terrestrial orbits of Herbigs
+      Lucas Labadie: What have we learned on the inner regions of protoplanetary disks with long-baseline interferometry?
       Cade Bürgy: A detailed study of the CO overtone emission from the inner gasous discs around Herbigs
       Caitlyn Hardiman: TBD
       Ciaran Rogers: Fitting CO bandhead emission to determine the inner-disc properties of externally irradiated Herbig Ae discs in NGC 3603.
