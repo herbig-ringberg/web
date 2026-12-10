@@ -18,7 +18,7 @@ program:
 
   - day: Monday 18th of January
     time: "09:00 – 10:30"
-    title: Talks 1 - Chair: Milou Temmink
+    title: Talks (Chair Milou Temmink)
     description: |2-
       Introductory Remarks
       Olja Panic: Emergence of the youngest debris discs
@@ -32,7 +32,7 @@ program:
 
   - day: Monday 18th of January
     time: "11:00 – 12:30"
-    title: Talks 2 - Chair: Ciaran Rogers
+    title: Talks 2 (Chair Ciaran Rogers)
     description: |2-
       Lucas Stapper: The Herbig population: A 1 kpc study of Herbig stars and their protoplanetary disks
       Haochang Jiang: Broadband dust SED fitting of Herbigs
@@ -76,7 +76,7 @@ program:
 
   - day: Tuesday 19th of January
     time: "09:00 – 10:30"
-    title: Talks 3 - Chair: Jamila Pegues
+    title: Talks 3 (Chair Jamila Pegues)
     description: |2-
       Joshua Lovell: Protoplanetary disk evolution and debris disk formation in Taurus: an SMA & ALMA + SED study of all the earliest type class II & III stars
       Sebastian Marino: TBD
@@ -90,7 +90,7 @@ program:
 
   - day: Tuesday 19th of January
     time: "11:00 – 12:30"
-    title: Talks 4 - Chair: Lucas Stapper
+    title: Talks 4 (Chair Lucas Stapper)
     description: |2-
       Alice Booth: Herbig disk chemistry: moving from the outer to the inner disk
       Clara Ross: Spectral Line Surveys of Disks around Intermediate-Mass Stars
@@ -103,7 +103,7 @@ program:
 
   - day: Tuesday 19th of January
     time: "14:00 – 15:30"
-    title: Talks 5 - Chair: Antoine Alaguero
+    title: Talks 5 (Chair Antoine Alaguero)
     description: |2-
       Dana Anderson: Cold Chemistry Tracers in T Tauri and Herbig Planet-forming Disks.
       Maria Ramirez-Tannus: TBD
@@ -117,7 +117,7 @@ program:
 
   - day: Tuesday 19th of January
     time: "16:00 – 17:30"
-    title: Discussion Days 1 & 2 - Chair: Jonathan Williams & Alice Booth
+    title: Discussion Days 1 & 2 (Chairs Jonathan Williams & Alice Booth)
     description: Breakouts
 
   - day: Tuesday 19th of January
@@ -134,7 +134,7 @@ program:
 
   - day: Wednesday 20th of January
     time: "09:00 – 10:30"
-    title: Talks 6 - Chair: Iain Hammond
+    title: Talks 6 (Chair Iain Hammond)
     description: |2-
       Nienke van der Marel: TBD
       Nicolas Cuello: Beyond isolation: how stellar flybys shape planet-forming discs
@@ -148,7 +148,7 @@ program:
 
   - day: Wednesday 20th of January
     time: "11:00 – 12:30"
-    title: Talks 7 - Chair: Haochang Jiang
+    title: Talks 7 (Chair Haochang Jiang)
     description: |2-
       Antoine Alaguero: Disc dynamics and grain properties in the triple system V892 Tau
       Ignacio Mendigutia: TBD
@@ -181,7 +181,7 @@ program:
   
   - day: Thursday 21st of January
     time: "09:00 – 10:30"
-    title: Talks 8 - Chair: Jenny Calahan
+    title: Talks 8 (Chair Jenny Calahan)
     description: |2-
       Iain Hammond: A Disc within a Disc? The Status of the HD 169142 Follow-up Campaign
       Arun Roy: A Scattered-Light Census of Herbig Ae/Be Disks within 500 parsec using SPHERE/IRDIS.
@@ -195,7 +195,7 @@ program:
 
   - day: Thursday 21st of January
     time: "11:00 – 12:30"
-    title: Talks 9 - Chair: Jenny Frediani
+    title: Talks 9 (Chair Jenny Frediani)
     description: |2-
       Gwendolyn Meeus: The evolution of the X-ray emission in intermediate-mass PMS stars: connection to accretion properties?
       Lucia Fullana: Unveiling the Accretion Process in Massive Young Stellar Objects
@@ -208,7 +208,7 @@ program:
 
   - day: Thursday 21st of January
     time: "14:00 – 15:30"
-    title: Discussion Days 3 & 4 - Chairs: Ignacio Mendigutia & Nicolas Cuello
+    title: Discussion Days 3 & 4 (Chairs Ignacio Mendigutia & Nicolas Cuello)
     description: Breakouts
 
   - day: Thursday 21st of January
@@ -234,7 +234,7 @@ program:
 
   - day: Friday 22nd of January
     time: "09:00 – 10:30"
-    title: Talks 10 - Chair: Arun Roy
+    title: Talks 10 (Chair Arun Roy)
     description: |2-
       Guillaume Bourdarot: TBD
       Lucas Labadie: TBD
