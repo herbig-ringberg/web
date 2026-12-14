@@ -96,6 +96,7 @@ program:
       Clara Ross: Spectral Line Surveys of Disks around Intermediate-Mass Stars
       Milou Temmink: The peculiar C-rich chemistry of the HD 142527 disk triggered by late infall
       Jamila Pegues: Three Cheers for ALMA CHEER: Characterizing Planet-Forming Chemistry around Herbig Stars
+      Mihkel Kama: (Proto-)planetary contamination of early-type stars
 
   - day: Tuesday 19th of January
     time: "12:30 – 14:00"
