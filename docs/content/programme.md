@@ -107,7 +107,7 @@ program:
     title: Talks 5 (Chair Antoine Alaguero)
     description: |2-
       Dana Anderson: Cold Chemistry Tracers in T Tauri and Herbig Planet-forming Disks
-      Maria Ramirez-Tannus: TBD
+      Maria Ramirez-Tannus: eXtreme UV Environments (XUE): Externally irradiated Herbig disks in NGC6357
       Jenny Calahan: Modeling the Inner Disk of Herbigs
       Jenny Frediani: The chemistry of Herbig inner disks: connecting JWST observations and thermochemical models
       Josh Calcino: Morphological, kinematic, and chemical signatures of infall
