@@ -137,7 +137,7 @@ program:
     time: "09:00 – 10:30"
     title: Talks 6 (Chair Iain Hammond)
     description: |2-
-      Nienke van der Marel: TBD
+      Nienke van der Marel: Constraining icy pebble transport with ALMA observations and dust simulations
       Nicolas Cuello: Beyond isolation: how stellar flybys shape planet-forming discs
       Pedro Poblete: Environmental interactions in Class II systems and their impact on the disk-planet architecture
       Ollie Brown: Recovering Parametric Instability in Warped Discs Using a Global Grid-based Code (FARGO3D)
